@@ -66,11 +66,22 @@ Python 3.6+
    - Follow the instructions given **[here](https://stackoverflow.com/questions/52283840/i-cant-install-pyaudio-on-windows-how-to-solve-error-microsoft-visual-c-14)**
 
 6. **Run the Assistant**
-  - Run the main script:
+ - Run the main script:
     ```bash
     python jarvis.py
     ```
   - Now Enjoy with your own assistant !!!!
+
+6.1 **Run the Chatbot**
+  - Export your OpenAI API key (Linux/macOS):
+    ```bash
+    export OPENAI_API_KEY="your_key_here"
+    ```
+  - Run the chatbot script:
+    ```bash
+    python jarvis_chatbot.py
+    ```
+  - Type `exit` to end the conversation.
 
 7. **Deactivate the Virtual Environment**
    - After you're done, deactivate the virtual environment:
